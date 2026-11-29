@@ -78,3 +78,6 @@ packages:
   - name: skill-transkription
     type: skill
     description: "Transkribiert Audiodateien lokal mit Zeitstempeln, im Hintergrund, mit Fortschritt im wachsenden Transkript (Apple Silicon)"
+  - name: knowledge-guided-dialog
+    type: knowledge
+    description: "Geführter Dialog — Standardform einer geführten Session: Workflow-Frage, Startup mit Plan und Tickets, Regel Weiter, Rückfragen und Ehrlichkeit, Cleanup am Ende"
