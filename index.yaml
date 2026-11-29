@@ -72,3 +72,9 @@ packages:
   - name: skill-blog-pdf
     type: skill
     description: "Wandelt einen Blog aus @Blog/ in ein druckfertiges PDF in @PDF/ um (macOS, Google Chrome)"
+  - name: worker-mlx-whisper
+    type: worker
+    description: "Arbeitspferd mlx-whisper: Python mit mlx-whisper und PyAV für lokale Transkription auf der Apple-GPU, ohne torch und ohne Modell (nur Apple Silicon)"
+  - name: skill-transkription
+    type: skill
+    description: "Transkribiert Audiodateien lokal mit Zeitstempeln, im Hintergrund, mit Fortschritt im wachsenden Transkript (Apple Silicon)"
