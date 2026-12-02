@@ -81,3 +81,6 @@ packages:
   - name: knowledge-guided-dialog
     type: knowledge
     description: "Geführter Dialog — Standardform einer geführten Session: Workflow-Frage, Startup mit Plan und Tickets, Regel Weiter, Rückfragen und Ehrlichkeit, Cleanup am Ende"
+  - name: skill-work
+    type: skill
+    description: "Wechselt mit \"work in X\" in ein anderes Projekt des Vaults - startet dort eine Subsession, holt einen archivierten Chat zurück oder legt das Projekt an"
