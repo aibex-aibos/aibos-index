@@ -84,3 +84,6 @@ packages:
   - name: skill-work
     type: skill
     description: "Wechselt mit \"work in X\" in ein anderes Projekt des Vaults - startet dort eine Subsession, holt einen archivierten Chat zurück oder legt das Projekt an"
+  - name: mod-aibos-cockpit
+    type: mod
+    description: "Seitenleiste AIBOS Cockpit für Claude Code mit Bausteinen, Einstellungen, Hubs, Monitor, Workspaces und Projekt, ohne Tokenkosten"
