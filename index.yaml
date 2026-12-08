@@ -84,3 +84,6 @@ packages:
   - name: skill-work
     type: skill
     description: "Wechselt mit \"work in X\" in ein anderes Projekt des Vaults - startet dort eine Subsession, holt einen archivierten Chat zurück oder legt das Projekt an"
+  - name: assistant-berta
+    type: assistant
+    description: "Assistentin Berta, begleitet Berater von der Bestandsaufnahme bis zum Angebot mit messbarem ROI"
