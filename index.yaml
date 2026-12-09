@@ -87,3 +87,6 @@ packages:
   - name: mod-aibos-cockpit
     type: mod
     description: "Seitenleiste AIBOS Cockpit für Claude Code mit Bausteinen, Einstellungen, Hubs, Monitor, Workspaces und Projekt, ohne Tokenkosten"
+  - name: app-calcador
+    type: app
+    description: "Calcador, ein Taschenrechner nach dem Vorbild HP-15C mit Einheiten, als privates Artefakt von claude.ai."
