@@ -68,7 +68,7 @@ packages:
     description: "Zerlegt einen Beitrag (Transkript, Markdown, PDF) in Einzelaussagen, stuft sie nach Art, Beleg und Reichweite ein und speichert das Wissensprofil, auf Wunsch mit Meta-Ebenen"
   - name: skill-improve
     type: skill
-    description: "Verbesserungswünsche an Wissen, Skills und Assistenten erfassen, im IMPROVED-Modus erproben und beim Maintainer ins Konzeptprojekt sammeln"
+    description: "Tickets an Wissen, Skills und Assistenten absetzen (Wunsch, Fehler, Frage, Aufgabe), Wünsche im IMPROVED-Modus erproben und Tickets beim Maintainer ins Konzeptprojekt sammeln"
   - name: skill-blog-pdf
     type: skill
     description: "Wandelt einen Blog aus @Blog/ in ein druckfertiges PDF in @PDF/ um (macOS, Google Chrome)"
