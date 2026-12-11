@@ -90,3 +90,6 @@ packages:
   - name: app-calcador
     type: app
     description: "Calcador, ein Taschenrechner nach dem Vorbild HP-15C mit Einheiten, als privates Artefakt von claude.ai."
+  - name: assistant-webinar-guru
+    type: assistant
+    description: "Webinar-Guru, zeichnet angekündigte Webinare auf dem Mac ohne Eingabe auf"
