@@ -92,4 +92,4 @@ packages:
     description: "Calcador, ein Taschenrechner nach dem Vorbild HP-15C mit Einheiten, als privates Artefakt von claude.ai."
   - name: skill-ticket
     type: skill
-    description: "Setzt Tickets an AIBOS-Pakete ab, sammelt sie aus allen Workspaces ins Konzeptprojekt und zeigt die offenen."
+    description: "Setzt Tickets an AIBOS-Pakete ab, sammelt sie aus allen Workspaces ins Konzeptprojekt, zeigt die offenen und probiert die wirksamen für eine Session aus."
