@@ -83,7 +83,7 @@ packages:
     description: "Geführter Dialog — Standardform einer geführten Session: Startup mit Plan, Tickets und Git, Basisablauf von Planung bis Wartung mit Phasennummer im Prefix, Regel Weiter mit Führung übernehmen, Rückfragen mit Schaltern, Cleanup am Ende"
   - name: skill-work
     type: skill
-    description: "Wechselt mit \"work in X\" in ein anderes Projekt des Vaults - startet dort eine Subsession, holt einen archivierten Chat zurück oder legt das Projekt an"
+    description: "Wechselt mit \"work in X\" in ein anderes Projekt des Vaults - knappe Ausgabe mit Aufgabenliste, legt ein fehlendes Projekt an, initialisiert ein unvollständiges und startet dort eine Subsession"
   - name: mod-aibos-cockpit
     type: mod
     description: "Seitenleiste AIBOS Cockpit für Claude Code mit Toolkit, Einstellungen, Hubs, Monitor, Kommando, Workspaces und Projekt, ohne Tokenkosten"
