@@ -93,3 +93,6 @@ packages:
   - name: skill-ticket
     type: skill
     description: "Setzt Tickets an AIBOS-Pakete ab, sammelt sie aus allen Workspaces ins Konzeptprojekt, zeigt die offenen und probiert die wirksamen für eine Session aus."
+  - name: knowledge-workflows
+    type: knowledge
+    description: "Workflow-Engine — Workflows als Zustandsmaschinen starten, Events prüfen und protokollieren, Zustand für Clients lesen (Prototyp von aibos --workflow)"
