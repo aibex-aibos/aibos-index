@@ -96,3 +96,6 @@ packages:
   - name: knowledge-workflows
     type: knowledge
     description: "Workflow-Engine — Workflows als Zustandsmaschinen starten, Events prüfen und protokollieren, Zustand für Clients lesen (Prototyp von aibos --workflow)"
+  - name: workflow-rapid-prototyping
+    type: workflow
+    description: "Rapid Prototyping — Iterationen aus Sprint-Ziel, Kandidat, Test und Freigabe ohne Fragepakete; Vorhaben über Sprints für Absicht, Spec und Plan; Maschine auf der Engine knowledge-workflows"
