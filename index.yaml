@@ -98,4 +98,4 @@ packages:
     description: "Workflow-Engine — Workflows als strukturierten Baum ausführen, Events prüfen und protokollieren, Baum mit Stand für Clients ausgeben (Prototyp von aibos --workflow)"
   - name: workflow-rapid-prototyping
     type: workflow
-    description: "Rapid Prototyping — Iterationen aus Sprint-Ziel, Kandidat, Test und Freigabe ohne Fragepakete; Vorhaben über Sprints für Absicht, Spec und Plan; Maschine auf der Engine knowledge-workflows"
+    description: "Rapid Prototyping — Iterationen aus Sprint-Ziel, Kandidat, Test und Freigabe ohne Fragepakete; Vorhaben über Sprints für Absicht, Spec und Plan; YAML-Definition als Baum auf der Engine knowledge-workflows 0.2"
