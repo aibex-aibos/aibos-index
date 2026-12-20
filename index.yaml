@@ -99,3 +99,6 @@ packages:
   - name: workflow-rapid-prototyping
     type: workflow
     description: "Rapid Prototyping — Iterationen aus Sprint-Ziel, Kandidat, Test und Freigabe ohne Fragepakete; Vorhaben über Sprints für Absicht, Spec und Plan; YAML-Definition als Baum auf der Engine knowledge-workflows 0.2"
+  - name: assistant-liv
+    type: assistant
+    description: "Assistentin Liv, unsere Künstlerin, komponiert künftig Musik im Stil vorgegebener Samples"
