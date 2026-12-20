@@ -102,3 +102,6 @@ packages:
   - name: assistant-liv
     type: assistant
     description: "Assistentin Liv, unsere Künstlerin, komponiert künftig Musik im Stil vorgegebener Samples"
+  - name: knowledge-plugins
+    type: knowledge
+    description: "Plugin-Regel von AIbex AIBOS — das Plugin-Interface für native AIBOS-Apps, mit Referenz und Prüfbefehl"
