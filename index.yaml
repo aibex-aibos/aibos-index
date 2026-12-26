@@ -105,3 +105,6 @@ packages:
   - name: knowledge-plugins
     type: knowledge
     description: "Plugin-Regel von AIbex AIBOS — das Plugin-Interface für native AIBOS-Apps, mit Referenz und Prüfbefehl"
+  - name: worker-muse-score
+    type: worker
+    description: "Arbeitspferd MuseScore Studio 4.7.8 für Notenblätter (macOS; lädt 207 MB von GitHub, 524 MB entpackt)"
