@@ -108,3 +108,6 @@ packages:
   - name: worker-muse-score
     type: worker
     description: "Arbeitspferd MuseScore Studio 4.7.8 für Notenblätter (macOS; lädt 207 MB von GitHub, 524 MB entpackt)"
+  - name: skill-sheet-music
+    type: skill
+    description: "Baut zu einem Musikstück ein Notenblatt für Klavier (PDF, MuseScore-Datei, MIDI), schwarz oder farbig, mit Akkorden, Tonfolge und Taktnummern, und trägt Fingersätze nach (macOS, Google Chrome, MuseScore über worker-muse-score)"
