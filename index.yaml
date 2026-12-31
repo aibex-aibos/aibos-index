@@ -98,7 +98,7 @@ packages:
     description: "Workflow-Engine — Workflows als strukturierten Baum ausführen, Events prüfen und protokollieren, Baum mit Stand für Clients ausgeben (Prototyp von aibos --workflow)"
   - name: workflow-rapid-prototyping
     type: workflow
-    description: "Rapid Prototyping — Iterationen aus Absicht, Kandidat mit Schrittliste, Upgrade, Test und Freigabe; Abschluss mit Plan, Release bauen? (Ja · Plan ändern · Abbrechen), Report, Release und Zusammenfassung; Baum mit Symbolen auf der Engine knowledge-workflows 0.3"
+    description: "Rapid Prototyping — Iterationen aus Absicht, Kandidat mit Schrittliste, Upgrade, Test und Freigabe; Abschluss mit Plan, Release bauen? (Ja · Plan ändern · Abbrechen), Report, Release und Zusammenfassung; Baum mit Symbolen auf der Engine knowledge-workflows 0.3 oder neuer"
   - name: assistant-liv
     type: assistant
     description: "Assistentin Liv, unsere Künstlerin, komponiert künftig Musik im Stil vorgegebener Samples"
