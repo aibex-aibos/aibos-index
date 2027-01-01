@@ -99,6 +99,9 @@ packages:
   - name: workflow-rapid-prototyping
     type: workflow
     description: "Rapid Prototyping — Iterationen aus Absicht, Kandidat mit Schrittliste, Upgrade, Test und Freigabe; Abschluss mit Plan, Release bauen? (Ja · Plan ändern · Abbrechen), Report, Release und Zusammenfassung; Baum mit Symbolen auf der Engine knowledge-workflows 0.3 oder neuer"
+  - name: workflow-prototyping
+    type: workflow
+    description: "Prototyping — Iterationen aus Ziel (Feature · Ticket · Agenda · Stop), Kandidat mit Schrittliste, Upgrade, Test und Freigabe, mit Abbruch und Rückrollen; Baum auf der Engine knowledge-workflows 0.7 oder neuer, mit Zielstapel und Basis"
   - name: assistant-liv
     type: assistant
     description: "Assistentin Liv, unsere Künstlerin, komponiert künftig Musik im Stil vorgegebener Samples"
