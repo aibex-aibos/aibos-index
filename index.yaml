@@ -102,6 +102,9 @@ packages:
   - name: workflow-prototyping
     type: workflow
     description: "Prototyping — Iterationen aus Ziel (Feature · Ticket · Agenda · Stop), Kandidat mit Schrittliste, Upgrade, Test und Freigabe, mit Abbruch und Rückrollen; Baum auf der Engine knowledge-workflows 0.7 oder neuer, mit Zielstapel und Basis"
+  - name: workflow-release
+    type: workflow
+    description: "Release — aus einem freigegebenen Kandidaten v<x.y.z>-rc<n> das Release bauen: Plan, Release bauen? (OK · Plan ändern · Abbruch), Report, Release, Veröffentlichung, Upgrade, Tickets; Zusammenfassung und Commit immer; Baum auf der Engine knowledge-workflows 0.7 oder neuer"
   - name: assistant-liv
     type: assistant
     description: "Assistentin Liv, unsere Künstlerin, komponiert künftig Musik im Stil vorgegebener Samples"
